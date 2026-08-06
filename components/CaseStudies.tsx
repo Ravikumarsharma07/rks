@@ -73,7 +73,7 @@ const caseStudies: CaseStudy[] = [
       { number: "[31.7k+]", label: "Total Impressions" },
       { number: "[~7.0]", label: "Average Position" },
     ],
-    imageSrc: "/Gsc-result-jyoti.png",
+    imageSrc: "/GSC-result-jyoti.png",
     imageAlt: "Google Search Console performance graph for Jyoti Ambulance Services",
   },
 ];
