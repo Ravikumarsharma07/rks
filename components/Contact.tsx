@@ -39,7 +39,6 @@ const ContactSection = () => {
           message: formData.message,
         }),
       });
-
       if (response.status === 200) {
         setFormData({ name: "", email: "", message: "", company: "" });
         toast({
@@ -82,14 +81,14 @@ const ContactSection = () => {
 
             <div className="flex flex-col gap-4 mb-10">
               <a
-                href="mailto:ravikrsharma207@example.com"
+                href="mailto:ravikrsharma207@gmail.com"
                 className="flex items-center gap-3 text-[#1B1F24] dark:text-[#EDEBE4] hover:text-[#14B8A6] dark:hover:text-[#14B8A6] transition-colors font-inter font-medium text-sm w-fit"
               >
                 <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-[#6B7078]">
                   <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
                   <polyline points="22,6 12,13 2,6"></polyline>
                 </svg>
-                ravikrsharma207@example.com
+                ravikrsharma207@gmail.com
               </a>
               <a
                 href="https://wa.me/+918920878094"

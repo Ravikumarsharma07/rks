@@ -118,7 +118,7 @@ const DevelopmentProjectsSection = () => {
               <BrowserChrome domain={project.domain} />
 
               <div className="relative w-full aspect-[16/9] bg-[#E5E3DB] dark:bg-[#20252D] border-b border-[#DEDBD2] dark:border-[#2A2F36]">
-                <div className="inset-0 flex justify-center items-center absolute z-50 bg-[#E5E3DB]/30 dark:bg-[#20252D]/40"></div>
+                <div className="inset-0 flex justify-center items-center absolute z-50 bg-[#E5E3DB]/10 dark:bg-[#20252D]/30"></div>
                 <Image
                   src={project.imageSrc}
                   alt={project.imageAlt}

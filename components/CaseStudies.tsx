@@ -41,8 +41,8 @@ const caseStudies: CaseStudy[] = [
     ],
     stack: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
     results: [
-      { number: "[280+]", label: "Targeted Monthly Visitors" },
-      { number: "[12k+]", label: "Search Impressions" },
+      { number: "[400+]", label: "Targeted Monthly Visitors" },
+      { number: "[45k+]", label: "Search Impressions" },
       { number: "[150+]", label: "City-Specific Pages Deployed" },
     ],
     // testimonial: {
@@ -50,7 +50,7 @@ const caseStudies: CaseStudy[] = [
     //   author: "[Name]",
     //   role: "[Title, Maa Ambulance Service]",
     // },
-    imageSrc: "/GSC-result-maa.png",
+    imageSrc: "/GSC-result-maa-400.png",
     imageAlt: "Google Search Console performance graph for Maa Ambulance Service",
   },
   {
@@ -126,7 +126,7 @@ const CaseStudiesSection = () => {
                     alt={study.imageAlt}
                     fill
                     sizes="(min-width: 1024px) 50vw, 100vw"
-                    className="object-cover opacity-90 hover:opacity-100 transition-opacity duration-300"
+                    className="object-cover opacity-100 transition-opacity duration-300"
                   />
                 </div>
 

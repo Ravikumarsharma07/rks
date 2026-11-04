@@ -8,11 +8,12 @@ export async function POST(req: NextRequest) {
   const {name, email, message} = await req.json();
   try {
     const { data, error } = await resend.emails.send({
-      from: "Message from protfolio website <onboarding@resend.dev>",
-      to: ["ravikrsharma207@gmail.com"],
+      from: "Acme <onboarding@resend.dev>",
+      to: ["ravikr.sharma2007@gmail.com"],
       subject: "Message from portfolio website!",
       react: EmailTemplate({ firstName:name, content: message, email:email }),
     });
+    console.log(data, error);
     if (error) {
       console.log(error);
       return Response.json({ error }, { status: 500 });
